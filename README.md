@@ -36,5 +36,5 @@ A Jenkins-based CI/CD project using Docker.
 ## Connect With Me
 
 - GitHub: https://github.com/OussamaAHORIG
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your professional email]
+- LinkedIn: https://www.linkedin.com/in/oussama-ahorig-8b8a09258/
+- Email: ahorigue@gmail.com
