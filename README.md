@@ -1,16 +1,40 @@
-## Hi there 👋
+# Oussama Ahorig
 
-<!--
-**OussamaAHORIG/OussamaAHORIG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Full Stack Java Developer
 
-Here are some ideas to get you started:
+Master's Graduate in Software Engineering,
+passionate about building scalable web applications
+and developing reliable software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Software Engineering Master's graduate.
+- Focused on Full Stack Java Development.
+- Interested in backend architecture and REST APIs.
+- Building practical software projects.
+- Based in Morocco.
+
+## Tech Stack
+
+### Backend
+Java · Spring Boot · REST APIs · Python
+
+### Frontend
+Angular · React · React Native · TypeScript
+
+### Database & Tools
+SQL · Docker · Git · GitHub
+
+## Featured Projects
+
+### GHILA
+A web-based project built with Next.js and TypeScript.
+
+### DevOps Pipeline
+A Jenkins-based CI/CD project using Docker.
+
+## Connect With Me
+
+- GitHub: https://github.com/OussamaAHORIG
+- LinkedIn: [Your LinkedIn URL]
+- Email: [Your professional email]
